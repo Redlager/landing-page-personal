@@ -1,0 +1,46 @@
+<div id="cookie-notice-banner" class="cookie-consent-banner" role="status" aria-live="polite">
+      <div class="cookie-consent-message">
+        <p class="text-sm text-white/90">
+          Usamos Google Analytics y Microsoft Clarity para entender cómo se navega este sitio. Más información en nuestra <a href="/politica-de-privacidad.html" class="underline text-pink-300 hover:text-pink-200">Política de Privacidad</a>.
+        </p>
+      </div>
+      <div class="cookie-consent-actions">
+        <button id="cookie-notice-accept" class="cookie-accept-btn btn-primary text-sm px-3 py-1">Aceptar</button>
+      </div>
+    </div>
+    <!-- Nav -->
+    <nav
+      class="fixed top-0 left-0 right-0 z-40 backdrop-blur bg-gray-900/70 border-b border-white/5"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between"
+      >
+        <a
+          href="/"
+          class="font-extrabold tracking-tight flex items-center gap-2"
+        >
+          <img
+            id="site-logo"
+            src="/assets/marca.webp"
+            alt=""
+            class="w-8 h-8 rounded-full object-contain"
+            width="32" height="32"
+            decoding="async"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='inline-flex'"
+          />
+          <span
+            id="logo-fallback"
+            class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-pink-600"
+            style="display: none"
+            >CN</span
+          >
+          <span>CoderNeural</span>
+        </a>
+        <div class="hidden lg:flex items-center gap-6">{{links}}</div>
+        <a href="/#contacto" class="hidden lg:inline-block bg-pink-600 hover:bg-pink-500 px-4 py-2 rounded-lg text-sm font-semibold transition">Hablemos</a>
+        <details class="lg:hidden relative" id="menu">
+          <summary class="cursor-pointer font-semibold text-pink-300 py-1">Menú</summary>
+          <div class="absolute right-0 top-full bg-gray-900 rounded-xl p-5 shadow-xl grid gap-4 w-56">{{links}}</div>
+        </details>
+      </div>
+    </nav>

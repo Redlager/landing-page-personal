@@ -39,3 +39,4 @@ coverage/
 *.swo
 *.bak
 *.orig
+extras-md/
