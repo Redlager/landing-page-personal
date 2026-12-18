@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://coderneural.com/sitemap.xml
+Sitemap: https://coderneural.com.ar/sitemap.xml
 
 # Bloquear bots de entrenamiento de IA
 User-agent: GPTBot

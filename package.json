@@ -4,8 +4,9 @@
   "description": "Landing page personal para presentar mis **servicios de software e inteligencia artificial**.  \r Diseñada como carta de presentación profesional y publicada en **GitHub Pages + Cloudflare**.",
   "main": "script.js",
   "scripts": {
-    "build:css": "npx tailwindcss -i tailwind.css -o style.css --minify",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node _site-src/build.js && npm run build:css",
+    "build:css": "tailwindcss -i tailwind.css -o style.css --minify",
+    "test": "node _site-src/test.js"
   },
   "repository": {
     "type": "git",

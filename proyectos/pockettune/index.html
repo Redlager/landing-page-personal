@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Seguridad -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com https://www.clarity.ms; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://static.cloudflareinsights.com https://www.clarity.ms;" />
+
+    <!-- Progressive Web App / Windows -->
+    <meta name="theme-color" content="#0b0f1a" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon/favicon.ico" sizes="any" />
+    <link rel="shortcut icon" type="image/x-icon" href="/assets/favicon/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon/android-chrome-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon/android-chrome-512x512.png" />
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Fuente -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <title>PocketTune, ajustes de Android con Python y ADB | CoderNeural</title>
+    <meta name="description" content="PocketTune conecta una computadora con un teléfono Android autorizado, presenta un plan de ajustes y genera un informe para comparar el estado del dispositivo." />
+    <link rel="canonical" href="https://coderneural.com.ar/proyectos/pockettune/" />
+    <meta property="og:site_name" content="CoderNeural" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://coderneural.com.ar/proyectos/pockettune/" />
+    <meta property="og:title" content="PocketTune, ajustes de Android con Python y ADB | CoderNeural" />
+    <meta property="og:description" content="PocketTune conecta una computadora con un teléfono Android autorizado, presenta un plan de ajustes y genera un informe para comparar el estado del dispositivo." />
+    <meta property="og:image" content="https://coderneural.com.ar/assets/pockettune.webp" />
+    <meta property="og:image:alt" content="Visor de informes de PocketTune con el selector de archivos de evaluación" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PocketTune, ajustes de Android con Python y ADB | CoderNeural" />
+    <meta name="twitter:description" content="PocketTune conecta una computadora con un teléfono Android autorizado, presenta un plan de ajustes y genera un informe para comparar el estado del dispositivo." />
+    <meta name="twitter:image" content="https://coderneural.com.ar/assets/pockettune.webp" />
+    <meta name="twitter:image:alt" content="Visor de informes de PocketTune con el selector de archivos de evaluación" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://coderneural.com.ar/#organization",
+      "@type": "Organization",
+      "name": "CoderNeural",
+      "url": "https://coderneural.com.ar/",
+      "logo": "https://coderneural.com.ar/assets/marca.webp",
+      "email": "contacto@coderneural.com.ar",
+      "telephone": "+5493764983924",
+      "location": {
+        "@type": "Place",
+        "name": "Posadas, Misiones, Argentina"
+      }
+    },
+    {
+      "@id": "https://coderneural.com.ar/#website",
+      "@type": "WebSite",
+      "name": "CoderNeural",
+      "url": "https://coderneural.com.ar/",
+      "publisher": {
+        "@id": "https://coderneural.com.ar/#organization"
+      },
+      "inLanguage": "es-AR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://coderneural.com.ar/proyectos/pockettune/#webpage",
+      "url": "https://coderneural.com.ar/proyectos/pockettune/",
+      "name": "PocketTune, ajustes de Android con Python y ADB | CoderNeural",
+      "description": "PocketTune conecta una computadora con un teléfono Android autorizado, presenta un plan de ajustes y genera un informe para comparar el estado del dispositivo.",
+      "inLanguage": "es-AR",
+      "isPartOf": {
+        "@id": "https://coderneural.com.ar/#website"
+      },
+      "image": "https://coderneural.com.ar/assets/pockettune.webp",
+      "breadcrumb": {
+        "@id": "https://coderneural.com.ar/proyectos/pockettune/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://coderneural.com.ar/proyectos/pockettune/#work"
+      }
+    },
+    {
+      "@id": "https://coderneural.com.ar/proyectos/pockettune/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://coderneural.com.ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Proyectos",
+          "item": "https://coderneural.com.ar/proyectos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PocketTune",
+          "item": "https://coderneural.com.ar/proyectos/pockettune/"
+        }
+      ]
+    },
+    {
+      "@id": "https://coderneural.com.ar/proyectos/pockettune/#work",
+      "name": "PocketTune",
+      "description": "PocketTune conecta una computadora con un teléfono Android autorizado, presenta un plan de ajustes y genera un informe para comparar el estado del dispositivo.",
+      "url": "https://coderneural.com.ar/proyectos/pockettune/",
+      "@type": "CreativeWork",
+      "creator": {
+        "@id": "https://coderneural.com.ar/#organization"
+      },
+      "image": "https://coderneural.com.ar/assets/pockettune.webp"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body class="bg-gray-900 text-white antialiased pt-16">
+    <div id="cookie-notice-banner" class="cookie-consent-banner" role="status" aria-live="polite">
+      <div class="cookie-consent-message">
+        <p class="text-sm text-white/90">
+          Usamos Google Analytics y Microsoft Clarity para entender cómo se navega este sitio. Más información en nuestra <a href="/politica-de-privacidad.html" class="underline text-pink-300 hover:text-pink-200">Política de Privacidad</a>.
+        </p>
+      </div>
+      <div class="cookie-consent-actions">
+        <button id="cookie-notice-accept" class="cookie-accept-btn btn-primary text-sm px-3 py-1">Aceptar</button>
+      </div>
+    </div>
+    <!-- Nav -->
+    <nav
+      class="fixed top-0 left-0 right-0 z-40 backdrop-blur bg-gray-900/70 border-b border-white/5"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between"
+      >
+        <a
+          href="/"
+          class="font-extrabold tracking-tight flex items-center gap-2"
+        >
+          <img
+            id="site-logo"
+            src="/assets/marca.webp"
+            alt=""
+            class="w-8 h-8 rounded-full object-contain"
+            width="32" height="32"
+            decoding="async"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='inline-flex'"
+          />
+          <span
+            id="logo-fallback"
+            class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-pink-600"
+            style="display: none"
+            >CN</span
+          >
+          <span>CoderNeural</span>
+        </a>
+        <div class="hidden lg:flex items-center gap-6"><a class="nav-link" href="/">Inicio</a>
+          <a class="nav-link" href="/servicios/">Servicios</a>
+          <a class="nav-link" href="/proyectos/">Proyectos</a>
+          <a class="nav-link" href="/#sobre-mi">Quiénes somos</a>
+          <a class="nav-link" href="/#stack">Tecnologías</a>
+          <a class="nav-link" href="/#contacto">Contacto</a></div>
+        <a href="/#contacto" class="hidden lg:inline-block bg-pink-600 hover:bg-pink-500 px-4 py-2 rounded-lg text-sm font-semibold transition">Hablemos</a>
+        <details class="lg:hidden relative" id="menu">
+          <summary class="cursor-pointer font-semibold text-pink-300 py-1">Menú</summary>
+          <div class="absolute right-0 top-full bg-gray-900 rounded-xl p-5 shadow-xl grid gap-4 w-56"><a class="nav-link" href="/">Inicio</a>
+          <a class="nav-link" href="/servicios/">Servicios</a>
+          <a class="nav-link" href="/proyectos/">Proyectos</a>
+          <a class="nav-link" href="/#sobre-mi">Quiénes somos</a>
+          <a class="nav-link" href="/#stack">Tecnologías</a>
+          <a class="nav-link" href="/#contacto">Contacto</a></div>
+        </details>
+      </div>
+    </nav>
+    <main>
+      <div class="max-w-5xl mx-auto px-6 md:px-8 pt-8 pb-20">
+      <nav aria-label="Migas de pan" class="text-sm mb-10 text-white/80"><a class="more" href="/">Inicio</a> <span aria-hidden="true">/</span> <a class="more" href="/proyectos/">Proyectos</a> <span aria-hidden="true">/</span> <span aria-current="page">PocketTune</span></nav>
+      <header class="max-w-3xl mb-10 fade-in">
+  <p class="uppercase tracking-widest text-sm text-pink-300 mb-3">Herramienta de escritorio para Android</p>
+  <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-5">PocketTune permite revisar y ajustar Android sin acceso root</h1>
+  <p class="text-lg leading-relaxed text-white/80">PocketTune conecta una computadora con un teléfono Android autorizado, presenta un plan de ajustes y genera un informe para comparar el estado del dispositivo.</p>
+</header><img src="/assets/pockettune.webp" width="1200" height="630" alt="Visor de informes de PocketTune con el selector de archivos de evaluación"
+  class="w-full rounded-lg object-cover max-w-3xl mb-5" fetchpriority="high" /><section class="mt-12 fade-in">
+  <h2 class="section-title mb-4">Contexto</h2>
+  <p class="card-text leading-relaxed max-w-3xl">Al ajustar un teléfono Android desde una computadora, conviene conocer los valores originales y saber qué operaciones se pueden deshacer antes de aceptar un cambio.</p>
+</section><section class="mt-12 fade-in">
+  <h2 class="section-title mb-4">El problema</h2>
+  <p class="card-text leading-relaxed max-w-3xl">Una secuencia de comandos manuales dificulta reconstruir qué se modificó. Además, algunos ajustes se pueden restaurar y otras operaciones, como la limpieza de caché, no se pueden revertir por completo.</p>
+</section><section class="mt-12 fade-in">
+  <h2 class="section-title mb-4">La solución</h2>
+  <p class="card-text leading-relaxed max-w-3xl">Creamos una herramienta de consola que comprueba la conexión, registra el estado inicial y muestra un plan para su aprobación. Después de probar el teléfono, se puede solicitar la restauración de los ajustes compatibles o generar un informe comparativo.</p>
+</section><section class="mt-12 fade-in">
+  <h2 class="section-title mb-4">Funcionalidades principales</h2>
+  <ul class="list-disc pl-5 space-y-3 marker:text-pink-400 card-text"><li>Comprobación del dispositivo autorizado antes de aplicar ajustes.</li><li>Selección individual de aplicaciones candidatas a desinstalación para el usuario del teléfono.</li><li>Opciones para ajustar las animaciones o mantener su configuración original.</li><li>Visor local para comparar la memoria disponible, los paquetes activos y la configuración registrada.</li></ul>
+</section><section class="mt-12 fade-in">
+  <h2 class="section-title mb-4">Tecnologías utilizadas</h2>
+  <div class="flex gap-2 flex-wrap my-3"><span class="rounded-full bg-white/10 text-sm py-1 px-3">Python</span><span class="rounded-full bg-white/10 text-sm py-1 px-3">ADB</span><span class="rounded-full bg-white/10 text-sm py-1 px-3">JavaScript</span></div><ul class="list-disc pl-5 space-y-3 marker:text-pink-400 card-text"><li>Python organiza las comprobaciones, la confirmación de cambios y la generación de informes.</li><li>Android Debug Bridge (ADB) comunica la computadora con el dispositivo autorizado.</li><li>El visor usa HTML, CSS y JavaScript para leer el informe en formato Markdown.</li></ul>
+</section><section class="mt-12 fade-in">
+  <h2 class="section-title mb-4">Resultado</h2>
+  <p class="card-text leading-relaxed max-w-3xl">El informe documenta qué cambió entre dos mediciones. La memoria disponible y la cantidad de paquetes activos describen el estado del teléfono en esos momentos, pero no demuestran por sí solas una mejora de velocidad.</p>
+</section><section class="mt-12 fade-in">
+  <h2 class="section-title mb-4">Servicios relacionados</h2>
+  <div class="flex flex-wrap gap-5"><a class="more" href="/servicios/desarrollo-apis/">Desarrollo de APIs →</a></div>
+</section><section class="mt-12 fade-in">
+  <h2 class="section-title mb-4">Otros proyectos</h2>
+  <div class="flex flex-wrap gap-5"><a class="more" href="/proyectos/sv-abogadas/">S&amp;V Abogadas →</a><a class="more" href="/proyectos/chatbot-whatsapp-ia/">Bot de WhatsApp con IA →</a><a class="more" href="/proyectos/planuki/">Planuki →</a></div>
+</section><div class="mt-14"><a class="btn-primary" href="https://wa.me/5493764983924?text=Hola%2C%20me%20interesa%20desarrollar%20algo%20similar%20a%20PocketTune."><i aria-hidden="true" class="fa-brands fa-whatsapp mr-2"></i>Quiero desarrollar algo similar</a></div>
+    </div>
+    </main>
+    <footer class="pt-8 pb-24 bg-gray-800 text-gray-300 text-center px-5 text-sm">
+      <nav aria-label="Pie de página" class="flex justify-center flex-wrap gap-5 mb-5"><a class="nav-link" href="/">Inicio</a>
+          <a class="nav-link" href="/servicios/">Servicios</a>
+          <a class="nav-link" href="/proyectos/">Proyectos</a>
+          <a class="nav-link" href="/#sobre-mi">Quiénes somos</a>
+          <a class="nav-link" href="/#stack">Tecnologías</a>
+          <a class="nav-link" href="/#contacto">Contacto</a></nav>
+      <p>© <span id="year">2026</span> CoderNeural · Posadas, Misiones, Argentina</p>
+      <p class="my-3"><a href="mailto:contacto@coderneural.com.ar">contacto@coderneural.com.ar</a> · <a href="https://wa.me/5493764983924?text=Hola%2C%20quisiera%20saber%20m%C3%A1s%20sobre%20los%20servicios%20de%20CoderNeural.">WhatsApp +54 9 376 498 3924</a></p>
+      <a href="/politica-de-privacidad.html" class="underline">Política de privacidad</a>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a
+      href="https://wa.me/5493764983924?text=Hola%2C%20quisiera%20saber%20m%C3%A1s%20sobre%20los%20servicios%20de%20CoderNeural."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="hidden xl:flex fixed bottom-6 right-6 z-40 bg-green-500 hover:bg-green-600 text-white rounded-full w-14 h-14 items-center justify-center shadow-xl transition transform hover:scale-110"
+      aria-label="WhatsApp"
+    >
+      <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+    <script src="/script.js"></script>
+  </body>
+</html>
