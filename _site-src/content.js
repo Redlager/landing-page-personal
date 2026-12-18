@@ -37,6 +37,7 @@ const projects = [
     description: 'Planuki reúne eventos de Misiones en una agenda con filtros, mapa y fichas que permiten consultar cada función y sumarla al calendario.',
     summary: 'Agenda de eventos en Misiones con búsqueda por fecha y localidad, mapa y acceso al calendario.',
     image: 'planuki.webp', alt: 'Planuki · Qué hacer en Misiones',
+    external: 'https://planukimisiones.com.ar/', action: 'Visitar sitio',
     tech: ['Next.js', 'TypeScript', 'Fastify', 'PostgreSQL'], services: ['desarrollo-web', 'desarrollo-apis'],
     context: 'Para elegir un plan de fin de semana suele importar tanto la actividad como la distancia y el horario. Una misma propuesta puede tener varias funciones en días o lugares distintos.',
     problem: 'Cuando la información está repartida entre publicaciones, comparar opciones implica abrir varios enlaces y comprobar a qué fecha corresponde cada horario.',
